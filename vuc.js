@@ -28,7 +28,7 @@ void main(){vec2 p=(gl_FragCoord.xy*2.-r)/r.y;float asp=r.x/r.y;p.x/=clamp(asp*.
 for(float j=N-1.;j>=0.;j--){float k=j-f,id=j+n;vec2 q=p-m*(N-k)*.018*-1.-m*.1;float d=lo(q,k,id),x=fwidth(d),v=smoothstep(N-1.,N-2.4,k);
 float b=lo(q+vec2(-.018,.045),k,id);float bong=1.-(.5*exp(min(-b*-1.,0.)*13.)+.16*exp(min(b,0.)*42.))*v*step(b,.2);c*=mix(1.,bong,1.);
 vec3 g1=mau(id);g1=mix(day,g1,v);float vien=smoothstep(.014,.0,d)*.22*v;c=mix(c,g1*(1.+g)+vien,smoothstep(-x*.7,x*.7,d));}
-o=vec4(c+g*.4,1);}`);if(!k){cv.remove();return}
+o=vec4(c+g*.4,1);}`);if(!k){cv.parentNode.style.background='#17264d url(/vuc.jpg) center/100% 100%';cv.remove();return}
 let mx=0,my=0,ph=(so+goc_so)*3,cu=scrollY,v=0;vong(cv,(t,d)=>{duoi(d,3);const s=scrollY;v+=((s-cu)*.012-v)*(1-Math.exp(-6*d));cu=s;ph+=d*.24+v*(yen?0:.5);ph=Math.max(0,ph);const[w,h]=k.co(1.5);mx=chuot.co?chuot.x*2-1:Math.sin(t*.4)*.5;my=chuot.co?1-chuot.y*2:Math.cos(t*.5)*.5;k.u('r',w,h);k.u('t',t);k.u('ph',ph);k.u('doi',so+goc_so);k.u('m',mx,my);k.g.drawArrays(k.g.TRIANGLES,0,3)})})
 
 // Thẻ tác vụ ở bài 3
